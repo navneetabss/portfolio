@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navneet Kumar - Aspiring Software Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #00bcd4;
+            --secondary-color: #ff9800;
+            --background-color: #121212;
+            --surface-color: #1e1e1e;
+            --text-color: #e0e0e0;
+            --text-muted: #a0a0a0;
+        }
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+        #hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #004d40, var(--background-color));
+            border-bottom: 2px solid var(--primary-color);
+        }
+        #hero img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid var(--primary-color);
+            object-fit: cover;
+            box-shadow: 0 0 20px rgba(0, 188, 212, 0.4);
+        }
+        #hero h1 {
+            margin-top: 20px;
+            font-size: 3rem;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        #hero p { font-size: 1.2rem; color: var(--text-muted); }
+        .cta-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            background-color: var(--secondary-color);
+            color: var(--background-color);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .cta-button:hover { background-color: #ffb74d; transform: translateY(-2px); }
+        section { padding: 60px 0; }
+        h2 { font-size: 2.2rem; margin-bottom: 40px; color: var(--primary-color); text-align: center; }
+        #about p { max-width: 800px; margin: auto; font-size: 1.05rem; color: var(--text-muted); }
+        #skills { background: var(--surface-color); }
+        .skills-grid {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;
+        }
+        .skill-tag {
+            background: var(--background-color);
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: 1px solid var(--primary-color);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .skill-tag:hover { background: var(--primary-color); color: var(--background-color); }
+        .projects-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;
+        }
+        .project-card {
+            background: var(--surface-color);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            text-decoration: none;
+            color: inherit;
+            border-left: 5px solid var(--secondary-color);
+        }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        footer {
+            text-align: center; padding: 40px 20px; background: var(--surface-color);
+        }
+    </style>
+</head>
+<body>
+<header id="hero">
+    <img src="Navneet_photo.jpg" alt="Navneet Kumar">
+    <h1>Navneet Kumar</h1>
+    <p>MCA Student | Aspiring <b>Full-Stack Developer</b></p>
+    <p>Building foundational skills in <b>Data Structures</b>, <b>Algorithms</b>, and <b>Modern Development</b>.</p>
+    <a href="#projects" class="cta-button">View My Work</a>
+</header>
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>I am Navneet Kumar, a dedicated MCA student at Lovely Professional University...</p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">C++</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">HTML & CSS</div>
+            <div class="skill-tag">SQL/MySQL</div>
+            <div class="skill-tag">Git & GitHub</div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <a href="#" class="project-card"><h3>DSA Repository</h3><p>C++ implementations...</p></a>
+            <a href="#" class="project-card"><h3>Task Manager</h3><p>Simple CRUD app...</p></a>
+            <a href="#" class="project-card"><h3>CSV Processor</h3><p>Python automation...</p></a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Designed by Navneet Kumar | © 2025</p>
+</footer>
+</body>
+</html>
